@@ -1,14 +1,15 @@
+
 export const products = [
   {
     id: "fidora",
     name: "Fidora",
-    category: "Business Technology",
-    status: "In Development",
+    category: "Device Financing Technology",
+    status: "In Development Phase",
 
     tagline: "Making device ownership more accessible.",
 
     description:
-      "A device financing and lifecycle management platform that enables electronics retailers to offer installment payments while managing customer credit risk and financed devices.",
+      "Fidora is a device financing and lifecycle management platform designed to help electronics retailers offer installment payment options while managing customer credit risk and financed devices.",
 
     features: [
       "Customer credit risk management",
